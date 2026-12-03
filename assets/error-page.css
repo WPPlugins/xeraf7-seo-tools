@@ -1,0 +1,37 @@
+/* XeraF7 SEO Tools - 404 page. The accent colour is added as an inline style by the template. */
+:root{--bg:#07080f;--fg:#e8eaf6;--mut:#8b90b0;--card:rgba(255,255,255,.04);--bd:rgba(255,255,255,.09)}
+@media (prefers-color-scheme:light){:root{--bg:#f4f5fb;--fg:#12142a;--mut:#5b6080;--card:rgba(255,255,255,.7);--bd:rgba(18,20,42,.1)}}
+*{box-sizing:border-box;margin:0}
+body{min-height:100vh;background:var(--bg);color:var(--fg);font:16px/1.6 ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased;position:relative;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;background:radial-gradient(60rem 30rem at 15% -10%,color-mix(in srgb,var(--accent) 35%,transparent),transparent 60%),radial-gradient(45rem 28rem at 100% 10%,rgba(34,211,238,.18),transparent 60%);pointer-events:none}
+.wrap{position:relative;z-index:1;max-width:880px;margin:0 auto;padding:40px 22px 64px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:600;letter-spacing:.2px;color:var(--fg);text-decoration:none}
+.brand img{width:26px;height:26px;border-radius:7px}
+.brand i{width:22px;height:22px;border-radius:7px;background:linear-gradient(135deg,var(--accent),#22d3ee);display:inline-block}
+.hero{display:grid;grid-template-columns:auto 1fr;gap:34px;align-items:center;margin:56px 0 38px}
+.num{font:800 clamp(84px,18vw,168px)/.9 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:-6px;background:linear-gradient(135deg,var(--accent),#22d3ee);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 28px color-mix(in srgb,var(--accent) 55%,transparent))}
+.tag{display:inline-flex;align-items:center;gap:8px;font:600 11px/1 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.14em;color:var(--accent);border:1px solid color-mix(in srgb,var(--accent) 45%,transparent);background:color-mix(in srgb,var(--accent) 10%,transparent);padding:7px 11px;border-radius:999px}
+.tag:before{content:"";width:6px;height:6px;border-radius:50%;background:var(--accent);box-shadow:0 0 10px var(--accent)}
+h1{font-size:clamp(26px,4.4vw,40px);line-height:1.15;margin:16px 0 10px;letter-spacing:-.02em}
+.msg{color:var(--mut);max-width:52ch}
+form.s{display:flex;gap:8px;margin:0 0 30px}
+form.s input{flex:1;min-width:0;background:var(--card);border:1px solid var(--bd);color:var(--fg);padding:13px 16px;border-radius:12px;font:inherit;outline:none;backdrop-filter:blur(10px)}
+form.s input:focus{border-color:var(--accent);box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 25%,transparent)}
+form.s button{background:linear-gradient(135deg,var(--accent),#22d3ee);color:#fff;border:0;padding:0 22px;border-radius:12px;font-family:inherit;font-weight:600;font-size:15px;cursor:pointer}
+.sec{display:flex;justify-content:space-between;align-items:center;margin:8px 2px 12px;font:600 12px ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--mut);letter-spacing:.06em;text-transform:uppercase}
+.list{border:1px solid var(--bd);background:var(--card);border-radius:16px;overflow:hidden;backdrop-filter:blur(14px)}
+.row{display:grid;grid-template-columns:minmax(120px,190px) 1fr auto;gap:18px;align-items:center;padding:16px 20px;color:var(--fg);text-decoration:none;border-top:1px solid var(--bd);transition:background .2s}
+.row:first-child{border-top:0}
+.row:hover,.row:focus-visible{background:color-mix(in srgb,var(--accent) 12%,transparent);outline:none}
+.row b{font-weight:600}
+.row span{color:var(--mut);font-size:14px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.row code{font:12px ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--mut)}
+.row:hover code{color:var(--accent)}
+.dym{margin:0 0 26px}
+.dym .list .row{grid-template-columns:1fr auto}
+.foot{margin-top:34px;color:var(--mut);font-size:13px;text-align:center}
+@media(max-width:640px){.hero{grid-template-columns:1fr;gap:6px;margin:34px 0 26px}.row{grid-template-columns:1fr auto}.row span{display:none}}
+
+.grp{margin:0 0 22px}
+.foot a{color:var(--fg);text-decoration:none;border-bottom:1px solid var(--bd)}
+.foot a:hover,.foot a:focus-visible{color:var(--accent);border-color:var(--accent)}
